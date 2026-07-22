@@ -11,3 +11,9 @@ backups/
 # Arquivos do sistema
 .DS_Store
 Thumbs.db
+
+############################
+# IA
+############################
+settings.local.json
+graphify-out/

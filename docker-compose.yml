@@ -28,7 +28,7 @@ services:
       context: .
       args:
         TZ: ${TZ}
-    image: ${COMPOSE_PROJECT_NAME}/n8n:2.28.3
+    image: ${COMPOSE_PROJECT_NAME}/n8n:2.32.0
     container_name: ${COMPOSE_PROJECT_NAME}_app
     restart: unless-stopped
     env_file:
@@ -55,7 +55,9 @@ services:
 
 volumes:
   postgres_data:
+    name: ${COMPOSE_PROJECT_NAME}_postgres_data
   n8n_data:
+    name: ${COMPOSE_PROJECT_NAME}_n8n_data
 
 networks:
   n8n_network:
