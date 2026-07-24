@@ -1,6 +1,6 @@
 # Imagem base oficial do n8n. Use o Dockerfile para fixar a versao e,
 # se precisar, instalar pacotes/nodes extras no futuro.
-FROM n8nio/n8n:2.28.3
+FROM n8nio/n8n:2.32.0
 
 # Timezone (passada via build arg, default Sao Paulo)
 ARG TZ=America/Sao_Paulo
